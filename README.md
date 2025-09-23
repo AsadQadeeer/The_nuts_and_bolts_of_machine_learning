@@ -1,6 +1,5 @@
-# The_nuts_and_bolts_of_machine_learning
-### Machine Learning Course Project README
-
+# The Nuts and Bolts of Machine Learning
+### Course six of seven in the Google Advanced Data Analytics Professional Certificate program.
 This repository contains the projects and key learnings from the "Nuts and Bolts of Machine Learning" course, demonstrating the application of various Machine Learning concepts to solve real-world problems.
 
 ***
